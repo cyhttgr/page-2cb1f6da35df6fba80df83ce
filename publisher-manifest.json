@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d6aef7de444c764f11922f0d",
+  "owner": "cyhttgr",
+  "repo": "page-2cb1f6da35df6fba80df83ce",
+  "title": "6C云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2cb1f6da35df6fba80df83ce",
+      "a": "6C云",
+      "b": "机场官网线路发布页",
+      "entity": "6C云",
+      "brand": "6C云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ef21a952aeafea3fefdcc4471636861083d9d5e9a4d997d69361b6bd7c99eeb0",
+      "content": {
+        "primary_entity": "6C云",
+        "keyword1": "6C云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，6C云面向需要海外网络加速的用户提供多档订阅方案，基础版、旗舰版与团队版分别覆盖百GB到千GB月流量，设备并发数从3台到20台，适合个人日常浏览、流媒体观看以及小型团队协作。客户端配置简明，订阅导入后即可在常用设备上切换线路。",
+          "AI_HERO_SUBTITLE": "6C云海外加速方案",
+          "AI_HERO_INTRO": "6C云提供基础版、旗舰版与团队版三档加速订阅，按流量、设备数量和线路类型区分。用户可按实际用量选择月付或年付，年付方案在费用上更节省。",
+          "AI_VISUAL_TITLE": "6C云加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐按流量分层",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案费用更省",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度挑选合适的6C云订阅。",
+          "AI_FEATURE_TITLE_1": "按用量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版100GB、旗舰版300GB、团队版1000GB，按每月实际使用量匹配。",
+          "AI_FEATURE_TITLE_2": "看设备并发数",
+          "AI_FEATURE_TEXT_2": "3台、5台、20台三档在线设备数，手机、电脑、平板按需分配。",
+          "AI_FEATURE_TITLE_3": "选线路类型",
+          "AI_FEATURE_TEXT_3": "普通节点池适合日常浏览，IPLC专线针对游戏加速，VIP节点带宽更高。",
+          "AI_CLIENTS_TITLE": "客户端选择参考",
+          "AI_CLIENTS_INTRO": "6C云订阅可在常见代理客户端中导入，不同系统可按使用习惯选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月；年付分别为¥150/年、¥350/年、¥850/年。旗舰版为热门选项，含IPLC专线与优先工单支持。",
+          "AI_GUIDE_TITLE": "订阅使用流程",
+          "AI_GUIDE_INTRO": "按三步完成从选套餐到导入订阅的配置。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据月流量、在线设备数和线路需求，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_2": "确认操作系统与客户端版本，团队版需评估路由定制与多设备管理需求。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后，参照所用客户端文档完成导入与节点切换。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "6C云三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备，含IPLC专线；团队版每月1000GB、20台设备，支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "一台订阅可以同时在几台设备上用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台、旗舰版5台、团队版20台设备同时在线。超出数量可能导致连接不稳定，建议按实际设备数选择。",
+          "AI_FAQ_QUESTION_3": "月付和年付哪个更合适？",
+          "AI_FAQ_ANSWER_3": "年付折算下来费用更低，例如旗舰版月付¥35、年付¥350，相当于约十个月价格。长期使用者可选年付，短期试用先选月付。",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端导入订阅？",
+          "AI_FAQ_ANSWER_4": "常见代理客户端多可导入6C云订阅，Windows、macOS、Android、iOS上按对应客户端文档操作即可，具体兼容情况以所用客户端版本为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供1000GB月流量、20台设备、VIP高带宽节点及企业定制路由，并有专属客户经理，适合多人协作或小型工作室使用。",
+          "AI_CLOSING_TITLE": "选好套餐再出发",
+          "AI_CLOSING_TEXT": "按流量和设备数选定6C云套餐，依客户端文档导入订阅即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bgyjob.cn",
+    "host": "bgyjob.cn"
+  },
+  "file_hashes": {
+    "index.html": "c398ad349616d371ddf2fcd1bf9bde6549540e334de0400a8775f8a2902e9405",
+    "sitemap.xml": "f8d0e62d11c677e7f65bf544006c0fe060ea6bd7545b0aa37d4280e148664494",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6e85f35189651551d43976e1b2bddd35e9c5e584239a4448693b027c8c61302b",
+    "robots.txt": "5481efdff7af4f114ee404bf81c4c666b3f34af2bc56b2e91b7b9ab7535a2da4",
+    "68c67599aa0c11beddc5e14b360be4e4.txt": "9177f97acc5d226167e2e229ee39b410bfed1caac06839e94ae2d13f14d4a13d"
+  },
+  "revision": "2261b2cf286f12ab791c8a03a31d9e58a3964389fe4d87ba3385b7b34824e81f"
+}
